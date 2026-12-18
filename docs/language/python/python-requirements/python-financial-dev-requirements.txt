@@ -23,6 +23,8 @@ statsmodels
 
 # Financial Data
 openbb
+openbb-equity
+openbb-yfinance
 
 # HTTP Connection Tools
 requests
