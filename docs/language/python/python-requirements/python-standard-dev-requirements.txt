@@ -131,6 +131,8 @@ ffmpeg-python
 ## OpenBB
 openbb
 openbb-technical
+openbb-equity
+openbb-yfinance
 ## TA-Lib require the installation of C++ TA-Lib
 ## - Ref: https://ta-lib.org/install
 TA-Lib
