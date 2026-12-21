@@ -3,6 +3,8 @@ Python Installation Steps
 
 Ref: https://www.codingforentrepreneurs.com/blog/install-jupyter-notebooks-virtualenv
 
+0. Download from [Python Download](https://www.python.org/downloads/)
+
 1. Install python-3.9.7-macos11.pkg
 
 a. Follows the installation instruction
